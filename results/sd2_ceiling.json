@@ -1,0 +1,41 @@
+{
+  "cross": {
+    "n": 800,
+    "hits_w0_untilted": 157,
+    "hits_wT_untilted": 161,
+    "hits_hillclimb": 178,
+    "hits_restart_best": 179,
+    "restarts": 40,
+    "restarts_improved": 25,
+    "D_w_untilted": 0.005,
+    "D_max_untilted": 0.0275,
+    "D_arm_tilted": 0.04,
+    "sampling_net": 0.035
+  },
+  "same": {
+    "n": 800,
+    "hits_w0_untilted": 405,
+    "hits_wT_untilted": 581,
+    "hits_hillclimb": 589,
+    "hits_restart_best": 589,
+    "restarts": 40,
+    "restarts_improved": 0,
+    "D_w_untilted": 0.22,
+    "D_max_untilted": 0.23,
+    "D_arm_tilted": 0.22,
+    "sampling_net": 0.0
+  },
+  "switch": {
+    "n": 800,
+    "hits_w0_untilted": 146,
+    "hits_wT_untilted": 156,
+    "hits_hillclimb": 170,
+    "hits_restart_best": 174,
+    "restarts": 40,
+    "restarts_improved": 38,
+    "D_w_untilted": 0.0125,
+    "D_max_untilted": 0.035,
+    "D_arm_tilted": 0.37875,
+    "sampling_net": 0.36624999999999996
+  }
+}

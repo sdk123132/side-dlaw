@@ -1,0 +1,32 @@
+{
+  "cross": {
+    "n": 800,
+    "hits_w0": 157,
+    "tasks_with_hitter": 196,
+    "hits_fixed_w_opt": 178,
+    "D_fixed_w_opt": 0.02625,
+    "D_per_task_oracle": 0.04875,
+    "oracle_below_delta": true,
+    "D_tilted_measured": 0.04
+  },
+  "same": {
+    "n": 800,
+    "hits_w0": 405,
+    "tasks_with_hitter": 603,
+    "hits_fixed_w_opt": 589,
+    "D_fixed_w_opt": 0.23,
+    "D_per_task_oracle": 0.2475,
+    "oracle_below_delta": false,
+    "D_tilted_measured": 0.22
+  },
+  "switch": {
+    "n": 800,
+    "hits_w0": 146,
+    "tasks_with_hitter": 182,
+    "hits_fixed_w_opt": 170,
+    "D_fixed_w_opt": 0.03,
+    "D_per_task_oracle": 0.045,
+    "oracle_below_delta": true,
+    "D_tilted_measured": 0.37875
+  }
+}

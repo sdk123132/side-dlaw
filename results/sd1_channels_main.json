@@ -1,0 +1,29 @@
+{
+  "n": 800,
+  "hits": {
+    "A": 405,
+    "B": 582,
+    "C": 405,
+    "D": 582,
+    "E": 581,
+    "F": 573
+  },
+  "D_total": "177/800",
+  "D_G": "0",
+  "D_w": "177/800",
+  "CI_D_G": [
+    "0",
+    "0"
+  ],
+  "CI_D_w": [
+    "151/800",
+    "101/400"
+  ],
+  "P2_identity": true,
+  "P3_w_ge_g": true,
+  "Q2_D_G_nonzero": false,
+  "D_wmax_F_minus_C": "21/100",
+  "P4_ci_contains_zero": true,
+  "strict_coverage": 478,
+  "superset_coverage": 708
+}

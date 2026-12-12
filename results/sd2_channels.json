@@ -1,0 +1,89 @@
+{
+  "cross": {
+    "n": 800,
+    "hits": {
+      "A": 157,
+      "B": 189,
+      "C": 158,
+      "D": 188
+    },
+    "D_total": "1/25",
+    "D_G": "1/800",
+    "D_w": "31/800",
+    "A_vs_C_diff_tasks": 1,
+    "B_vs_D_diff_tasks": 1,
+    "strict_coverage": 73,
+    "superset_coverage": 603,
+    "hits_w0": 157,
+    "hits_wT": 161,
+    "hits_pool_opt": 178,
+    "sim_mismatch_arm_A": 0
+  },
+  "same": {
+    "n": 800,
+    "hits": {
+      "A": 405,
+      "B": 581,
+      "C": 405,
+      "D": 581
+    },
+    "D_total": "11/50",
+    "D_G": "0",
+    "D_w": "11/50",
+    "A_vs_C_diff_tasks": 0,
+    "B_vs_D_diff_tasks": 0,
+    "strict_coverage": 478,
+    "superset_coverage": 708,
+    "hits_w0": 405,
+    "hits_wT": 581,
+    "hits_pool_opt": 589,
+    "sim_mismatch_arm_A": 0
+  },
+  "switch": {
+    "n": 800,
+    "hits": {
+      "A": 146,
+      "B": 449,
+      "C": 146,
+      "D": 449
+    },
+    "D_total": "303/800",
+    "D_G": "0",
+    "D_w": "303/800",
+    "A_vs_C_diff_tasks": 0,
+    "B_vs_D_diff_tasks": 0,
+    "strict_coverage": 112,
+    "superset_coverage": 445,
+    "hits_w0": 146,
+    "hits_wT": 156,
+    "hits_pool_opt": 170,
+    "sim_mismatch_arm_A": 0
+  },
+  "verdict": "S-D2_跨世界存在G通道",
+  "verdict_inputs": {
+    "cross": {
+      "p1": true,
+      "p2": true,
+      "d_g_zero": false,
+      "p3": false,
+      "p5_strict": false,
+      "p5_super": true
+    },
+    "same": {
+      "p1": true,
+      "p2": true,
+      "d_g_zero": true,
+      "p3": true,
+      "p5_strict": false,
+      "p5_super": true
+    },
+    "switch": {
+      "p1": true,
+      "p2": true,
+      "d_g_zero": true,
+      "p3": true,
+      "p5_strict": false,
+      "p5_super": true
+    }
+  }
+}
